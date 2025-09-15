@@ -1,0 +1,24 @@
+<template>
+  <div class="slds-box slds-theme_default slds-m-around_medium" style="width:300px; border-radius:8px;">
+    
+    <!-- Product Image -->
+    <div class="slds-m-bottom_small" style="text-align:center;">
+      <img src="https://via.placeholder.com/150" alt="Vegetable" style="width:150px; height:150px; border-radius:8px;">
+    </div>
+
+    <!-- Product Info -->
+    <h2 class="slds-text-heading_small slds-m-bottom_xx-small">
+      Fresh Organic Carrots
+    </h2>
+    <p class="slds-text-body_small slds-m-bottom_small">
+      Crunchy, sweet, and rich in vitamins. Perfect for salads and cooking.
+    </p>
+
+    <!-- Price and CTA -->
+    <div class="slds-grid slds-grid_align-spread slds-m-top_small">
+      <span class="slds-text-title_bold">₹120 / kg</span>
+      <button class="slds-button slds-button_brand">Add to Cart</button>
+    </div>
+
+  </div>
+</template>
